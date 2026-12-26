@@ -29,3 +29,5 @@ Rebuild *Market Hotspots in Helsinki* as an interactive dashboard (e.g. Streamli
 * **Finland first** - start with Finnish cities, with the city as an input so that other countries can be added later
 * **Open data** - use a downloadable dataset instead of live API calls, so that results are reproducible. First candidate: [Foursquare OS Places](https://huggingface.co/datasets/foursquare/fsq-os-places), once its coverage of Finland is checked
 * **Demand signal** - show population or total restaurants next to each zone, since having no competitors does not prove there is demand
+
+Details: [Future plan](docs/future-plan.md) | Open fixes: [TODO](docs/TODO.md)
