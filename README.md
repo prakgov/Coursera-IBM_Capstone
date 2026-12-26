@@ -12,10 +12,20 @@
 
 ## [Market Hotspots in Helsinki](project/marketHotspots_Helsinki.ipynb)
 ### Overview
-**Market Hotspots in Helsinki** - Extended the *popularVenues_Toronto* strategy towards an imaginary business problem of allocating profitable locations within the districts of Helsinki, Finland for a chain of Indian restaurants. Possible restaurant hot-spots are identified and visualized based on:
-* absence of other Indian restaurants in entire district
-* absence of other Indian restaurants within popular venues
+**Market Hotspots in Helsinki** - Extended the *popularVenues_Toronto* strategy towards an imaginary business problem of allocating profitable locations within the districts of Helsinki, Finland for a chain of Indian restaurants. Each district is placed in one of three zones, based on how much competition it has:
+* **Red (major competition)** - an Indian restaurant is among the district's top 10 venue categories
+* **Blue (minor competition)** - the district has an Indian restaurant, but not in its top 10 venue categories
+* **Green (benefit zone)** - no Indian restaurant was found in the district
+
+The saved results are a snapshot. Venue data from the FourSquare API changes over time, so a rerun will give different numbers.
 
 ### Reports
 - [Project Report - Documentation](report/REPORT_BenefitZones-for-IndianRestaurants-in-Helsinki.pdf)
 - [Project Report - Presentation](report/PRESENTATION_BenefitZones-for-IndianRestaurants-in-Helsinki.pdf)
+
+## Future Plan
+Rebuild *Market Hotspots in Helsinki* as an interactive dashboard (e.g. Streamlit) in a separate repository:
+* **Any cuisine** - show the red/blue/green zones for any type of restaurant, not only Indian
+* **Finland first** - start with Finnish cities, with the city as an input so that other countries can be added later
+* **Open data** - use a downloadable dataset instead of live API calls, so that results are reproducible. First candidate: [Foursquare OS Places](https://huggingface.co/datasets/foursquare/fsq-os-places), once its coverage of Finland is checked
+* **Demand signal** - show population or total restaurants next to each zone, since having no competitors does not prove there is demand
